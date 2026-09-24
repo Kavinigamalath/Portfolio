@@ -1,0 +1,19 @@
+{
+  "locked_window_size": 14,
+  "locked_hyperparameters": {
+    "fit_intercept": true,
+    "positive": false
+  },
+  "validation_mean_mse": 0.004632625124871279,
+  "validation_median_mse": 0.003181789645816088,
+  "tuning_subset": [
+    "JKH.N0000",
+    "COMB.N0000",
+    "LIOC.N0000",
+    "DIAL.N0000",
+    "HAYL.N0000"
+  ],
+  "horizon": 5,
+  "random_state": 42,
+  "search_type": "Exhaustive search over 12 standard Ordinary Least Squares (OLS) configurations"
+}
