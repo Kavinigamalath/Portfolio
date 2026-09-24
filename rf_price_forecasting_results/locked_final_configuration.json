@@ -1,0 +1,22 @@
+{
+  "locked_window_size": 14,
+  "locked_hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 10,
+    "min_samples_split": 2,
+    "min_samples_leaf": 4,
+    "max_features": "sqrt",
+    "bootstrap": true
+  },
+  "validation_mean_mse": 0.00447645532566525,
+  "validation_median_mse": 0.003108116496344868,
+  "tuning_subset": [
+    "JKH.N0000",
+    "COMB.N0000",
+    "LIOC.N0000",
+    "DIAL.N0000",
+    "HAYL.N0000"
+  ],
+  "horizon": 5,
+  "random_state": 42
+}
