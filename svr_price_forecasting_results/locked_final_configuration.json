@@ -1,13 +1,13 @@
 {
-  "locked_window_size": 5,
+  "locked_window_size": 63,
   "locked_hyperparameters": {
-    "C": 2.0,
-    "epsilon": 0.001,
+    "C": 0.1,
+    "epsilon": 0.005,
     "gamma": 0.05,
     "kernel": "rbf"
   },
-  "validation_mean_mse": 0.004780511804459395,
-  "validation_median_mse": 0.0028702826532739888,
+  "validation_mean_mse": 0.000661485491139269,
+  "validation_median_mse": 0.0004536082820974142,
   "tuning_subset": [
     "JKH.N0000",
     "COMB.N0000",
@@ -15,6 +15,6 @@
     "DIAL.N0000",
     "HAYL.N0000"
   ],
-  "horizon": 5,
+  "horizon": 1,
   "random_state": 42
 }
