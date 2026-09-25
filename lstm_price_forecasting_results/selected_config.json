@@ -1,66 +1,66 @@
 {
-  "trial_number": 25,
+  "trial_number": 39,
   "random_seed": 42,
   "window_size": 21,
-  "n_lstm_layers": 3,
-  "hidden_units": 80,
+  "n_lstm_layers": 1,
+  "hidden_units": 30,
   "activation": "tanh",
   "recurrent_activation": "sigmoid",
-  "dropout": 0.0,
-  "optimizer": "Adam",
+  "dropout": 0.2,
+  "optimizer": "RMSprop",
   "batch_size": 20,
   "learning_rate": 0.001,
   "patience": 15,
   "max_epochs": 150,
   "loss": "mse",
-  "mean_validation_mse": 0.0044468468055129055,
-  "median_validation_mse": 0.0027317232452332973,
-  "std_validation_mse": 0.0046554091656733,
+  "mean_validation_mse": 0.004462559497915209,
+  "median_validation_mse": 0.0027357267681509256,
+  "std_validation_mse": 0.004672650396384266,
   "stock_level_validation_results": [
     {
       "stock": "COMB.N0000",
-      "val_mse_normalized": 0.0027317232452332973,
-      "val_mae_normalized": 0.036593057215213776,
-      "val_mse_raw": 13.750947952270508,
-      "val_mae_raw": 2.557990074157715,
-      "best_epoch": 21,
-      "epochs_ran": 36
+      "val_mse_normalized": 0.0027357267681509256,
+      "val_mae_normalized": 0.036536719650030136,
+      "val_mse_raw": 13.76569652557373,
+      "val_mae_raw": 2.5543651580810547,
+      "best_epoch": 1,
+      "epochs_ran": 16
     },
     {
       "stock": "DIAL.N0000",
-      "val_mse_normalized": 0.001749559654854238,
-      "val_mae_normalized": 0.029640179127454758,
-      "val_mse_raw": 0.16522814333438873,
-      "val_mae_raw": 0.28792452812194824,
-      "best_epoch": 29,
-      "epochs_ran": 44
+      "val_mse_normalized": 0.0017581734573468566,
+      "val_mae_normalized": 0.029436703771352768,
+      "val_mse_raw": 0.16648907959461212,
+      "val_mae_raw": 0.28640419244766235,
+      "best_epoch": 4,
+      "epochs_ran": 19
     },
     {
       "stock": "HAYL.N0000",
-      "val_mse_normalized": 0.0036468945909291506,
-      "val_mae_normalized": 0.04202856495976448,
-      "val_mse_raw": 22.9776611328125,
-      "val_mae_raw": 3.3057384490966797,
-      "best_epoch": 5,
-      "epochs_ran": 20
+      "val_mse_normalized": 0.003642715746536851,
+      "val_mae_normalized": 0.042472224682569504,
+      "val_mse_raw": 23.062549591064453,
+      "val_mae_raw": 3.345463514328003,
+      "best_epoch": 2,
+      "epochs_ran": 17
     },
     {
       "stock": "JKH.N0000",
-      "val_mse_normalized": 0.001474047894589603,
-      "val_mae_normalized": 0.02593356929719448,
-      "val_mse_raw": 33.276695251464844,
-      "val_mae_raw": 3.913585901260376,
-      "best_epoch": 26,
-      "epochs_ran": 41
+      "val_mse_normalized": 0.0014943433925509453,
+      "val_mae_normalized": 0.026053112000226974,
+      "val_mse_raw": 0.3366612195968628,
+      "val_mae_raw": 0.39265674352645874,
+      "best_epoch": 48,
+      "epochs_ran": 63
     },
     {
       "stock": "LIOC.N0000",
-      "val_mse_normalized": 0.012632008641958237,
-      "val_mae_normalized": 0.0758904442191124,
-      "val_mse_raw": 230.79600524902344,
-      "val_mae_raw": 9.65228271484375,
-      "best_epoch": 98,
-      "epochs_ran": 113
+      "val_mse_normalized": 0.012681838124990463,
+      "val_mae_normalized": 0.07410028576850891,
+      "val_mse_raw": 195.3746337890625,
+      "val_mae_raw": 9.200905799865723,
+      "best_epoch": 136,
+      "epochs_ran": 150
     }
   ]
 }

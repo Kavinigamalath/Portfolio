@@ -4,7 +4,7 @@
     "fit_intercept": true,
     "positive": false
   },
-  "validation_mean_mse": 0.004632625124871279,
+  "validation_mean_mse": 0.00461562838712793,
   "validation_median_mse": 0.003181789645816088,
   "tuning_subset": [
     "JKH.N0000",
