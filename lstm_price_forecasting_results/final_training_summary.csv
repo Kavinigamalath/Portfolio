@@ -1,22 +1,22 @@
 Stock,Best_Epoch,Epochs_Ran,Training_Seconds,Model_Path,Status
-AEL.N0000,3,13,1.3842377662658691,lstm_price_forecasting_results\models\AEL.N0000_LSTM.pt,SUCCESS
-CFIN.N0000,2,12,1.3781824111938477,lstm_price_forecasting_results\models\CFIN.N0000_LSTM.pt,SUCCESS
-COMB.N0000,27,37,4.216981649398804,lstm_price_forecasting_results\models\COMB.N0000_LSTM.pt,SUCCESS
-DFCC.N0000,2,12,1.3402373790740967,lstm_price_forecasting_results\models\DFCC.N0000_LSTM.pt,SUCCESS
-DIAL.N0000,1,11,1.2253742218017578,lstm_price_forecasting_results\models\DIAL.N0000_LSTM.pt,SUCCESS
-HAYL.N0000,16,26,2.868009567260742,lstm_price_forecasting_results\models\HAYL.N0000_LSTM.pt,SUCCESS
-HHL.N0000,2,12,1.3274106979370117,lstm_price_forecasting_results\models\HHL.N0000_LSTM.pt,SUCCESS
-HNB.N0000,2,12,1.2910923957824707,lstm_price_forecasting_results\models\HNB.N0000_LSTM.pt,SUCCESS
-HNB.X000,20,30,3.320188283920288,lstm_price_forecasting_results\models\HNB.X000_LSTM.pt,SUCCESS
-JKH.N0000,5,15,1.6700434684753418,lstm_price_forecasting_results\models\JKH.N0000_LSTM.pt,SUCCESS
-LFIN.N0000,3,13,1.402573823928833,lstm_price_forecasting_results\models\LFIN.N0000_LSTM.pt,SUCCESS
-LIOC.N0000,26,36,3.900205373764038,lstm_price_forecasting_results\models\LIOC.N0000_LSTM.pt,SUCCESS
-LOLC.N0000,15,25,2.597297191619873,lstm_price_forecasting_results\models\LOLC.N0000_LSTM.pt,SUCCESS
-MELS.N0000,25,35,2.553464889526367,lstm_price_forecasting_results\models\MELS.N0000_LSTM.pt,SUCCESS
-NDB.N0000,12,22,2.327613115310669,lstm_price_forecasting_results\models\NDB.N0000_LSTM.pt,SUCCESS
-NTB.N0000,2,12,1.3172647953033447,lstm_price_forecasting_results\models\NTB.N0000_LSTM.pt,SUCCESS
-PLC.N0000,2,12,1.3578577041625977,lstm_price_forecasting_results\models\PLC.N0000_LSTM.pt,SUCCESS
-SAMP.N0000,7,17,1.944892406463623,lstm_price_forecasting_results\models\SAMP.N0000_LSTM.pt,SUCCESS
-SINS.N0000,2,12,1.269784688949585,lstm_price_forecasting_results\models\SINS.N0000_LSTM.pt,SUCCESS
-SUN.N0000,1,11,1.1000182628631592,lstm_price_forecasting_results\models\SUN.N0000_LSTM.pt,SUCCESS
-VONE.N0000,25,35,3.847886323928833,lstm_price_forecasting_results\models\VONE.N0000_LSTM.pt,SUCCESS
+ CFIN.N0000,10,25,3.3540616035461426,lstm_price_forecasting_results\models\_CFIN.N0000_LSTM.pt,SUCCESS
+ LFIN.N0000,38,53,6.99902868270874,lstm_price_forecasting_results\models\_LFIN.N0000_LSTM.pt,SUCCESS
+ PLC.N0000,22,37,4.513523578643799,lstm_price_forecasting_results\models\_PLC.N0000_LSTM.pt,SUCCESS
+ SINS.N0000,68,83,9.417844533920288,lstm_price_forecasting_results\models\_SINS.N0000_LSTM.pt,SUCCESS
+AEL.N0000,4,19,2.203320264816284,lstm_price_forecasting_results\models\AEL.N0000_LSTM.pt,SUCCESS
+COMB.N0000,42,57,6.59663462638855,lstm_price_forecasting_results\models\COMB.N0000_LSTM.pt,SUCCESS
+DFCC.N0000,17,32,3.870037317276001,lstm_price_forecasting_results\models\DFCC.N0000_LSTM.pt,SUCCESS
+DIAL.N0000,6,21,2.6079115867614746,lstm_price_forecasting_results\models\DIAL.N0000_LSTM.pt,SUCCESS
+HAYL.N0000,2,17,1.9948234558105469,lstm_price_forecasting_results\models\HAYL.N0000_LSTM.pt,SUCCESS
+HHL.N0000,14,29,3.447009325027466,lstm_price_forecasting_results\models\HHL.N0000_LSTM.pt,SUCCESS
+HNB.N0000,40,55,6.422111511230469,lstm_price_forecasting_results\models\HNB.N0000_LSTM.pt,SUCCESS
+HNB.X000,10,25,2.9371399879455566,lstm_price_forecasting_results\models\HNB.X000_LSTM.pt,SUCCESS
+JKH.N0000,37,52,6.101790904998779,lstm_price_forecasting_results\models\JKH.N0000_LSTM.pt,SUCCESS
+LIOC.N0000,12,27,3.095547676086426,lstm_price_forecasting_results\models\LIOC.N0000_LSTM.pt,SUCCESS
+LOLC.N0000,15,30,3.5060367584228516,lstm_price_forecasting_results\models\LOLC.N0000_LSTM.pt,SUCCESS
+MELS.N0000,22,37,3.029649496078491,lstm_price_forecasting_results\models\MELS.N0000_LSTM.pt,SUCCESS
+NDB.N0000,7,22,2.6598703861236572,lstm_price_forecasting_results\models\NDB.N0000_LSTM.pt,SUCCESS
+NTB.N0000,2,17,2.134385108947754,lstm_price_forecasting_results\models\NTB.N0000_LSTM.pt,SUCCESS
+SAMP.N0000,8,23,2.6881449222564697,lstm_price_forecasting_results\models\SAMP.N0000_LSTM.pt,SUCCESS
+SUN.N0000,10,25,2.5262715816497803,lstm_price_forecasting_results\models\SUN.N0000_LSTM.pt,SUCCESS
+VONE.N0000,8,23,2.6212401390075684,lstm_price_forecasting_results\models\VONE.N0000_LSTM.pt,SUCCESS
