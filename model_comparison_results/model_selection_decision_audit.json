@@ -1,10 +1,10 @@
 {
   "protocol": "Strict Two-Stage Model Selection (Train & Validation Only)",
-  "winning_model_selected_in_stage_1": "SRNN",
+  "winning_model_selected_in_stage_1": "LSTM",
   "selection_criteria": {
-    "val_normalized_mse": 0.00053322514508,
-    "generalization_ratio": 1.3289516028212958,
-    "val_r2": 0.9868805834225246
+    "val_normalized_mse": 0.0005342867814414,
+    "generalization_ratio": 1.3290968396192278,
+    "val_r2": 0.9868341570808774
   },
   "test_set_quarantine_preserved": true,
   "candidate_models_evaluated": [
