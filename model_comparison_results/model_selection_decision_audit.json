@@ -11,6 +11,7 @@
     "SRNN",
     "LSTM",
     "GRU",
+    "TCN",
     "SVR",
     "Random Forest",
     "Linear Regression"
