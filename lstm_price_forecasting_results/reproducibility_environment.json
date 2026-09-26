@@ -14,5 +14,6 @@
   "n_trials": 50,
   "train_ratio": 0.7,
   "validation_ratio": 0.15,
-  "test_ratio": 0.15
+  "test_ratio": 0.15,
+  "windowing_protocol": "Strict Zero-Overlap (make_windows_pure)"
 }
