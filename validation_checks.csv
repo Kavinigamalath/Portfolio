@@ -1,0 +1,15 @@
+Check_ID,Audit_Description,Status,Details
+CHECK_01,Strict Information Firewall: Formation precedes evaluation date,PASS,Min session step: 1
+CHECK_02,Evaluation Date Calendar Alignment,PASS,Final evaluation: 2026-05-05
+CHECK_03,"Frozen Optimization Hyperparameters (alpha=0.95, lambda=1.0, K=504)",PASS,Parameters unchanged from Part 2
+CHECK_04,Budget Constraint Compliance (sum(w) == 1.0),PASS,Max deviation: 3.33e-16
+CHECK_05,Long-Only Constraint Compliance (w_i >= 0),PASS,Min weight observed: 0.00e+00
+CHECK_06,Chronological Monotonicity & Uniqueness of Formation Dates,PASS,Unique dates: 128
+CHECK_07,Full Realized Asset Return Matrix Completeness (128x21),PASS,"Zero missing values across 2,688 observations"
+CHECK_08,"Initial Capital Allocation Consistency (Rs. 1,000,000 baseline)",PASS,"Endowment: Rs. 1,000,000.00"
+CHECK_09,Turnover Mathematical Definition & Initial Cash Deployment (t=0 turnover=1.0),PASS,Turnover t=0: 1.00
+CHECK_10,Official Sri Lankan CSE Statutory Tariff Adherence (112 bps / 61.25 bps),PASS,"Rates: 1.1200%, 0.6125%"
+CHECK_11,"Strict Mathematical Separation of Gross Return, Drag & Net Return",PASS,R_net == R_gross - drag across all sessions
+CHECK_12,Official S&P SL20 Benchmark Ingestion & Alignment,PASS,128 non-fabricated returns
+CHECK_13,Official ASPI Broad-Market Benchmark Ingestion & Alignment,PASS,128 non-fabricated returns
+CHECK_14,Equal-Weight Buy-and-Hold Benchmark Fidelity (1/21 initial allocation with natural drift),PASS,128 non-fabricated buy-and-hold returns
