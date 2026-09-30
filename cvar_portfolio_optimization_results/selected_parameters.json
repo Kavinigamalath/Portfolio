@@ -1,0 +1,74 @@
+{
+  "protocol": "Part 2 CVaR Parameter Selection & Optimal Weight Generation",
+  "research_title": "Portfolio Optimization on the Colombo Stock Exchange by Integrating LSTM Price Forecasts with CVaR Risk and Transaction Cost (2012-2026)",
+  "part_scope_note": "Part 2 strictly excludes transaction costs, turnover fees, and benchmark performance evaluation by design; transaction costs are incorporated in Part 3.",
+  "timeline_scope": {
+    "historical_scenarios_dataset": "2012-07-02 to 2026-05-05 (3,285 market sessions, providing up to 504-day historical scenario loss distributions)",
+    "lstm_model_training_context": "2015-2026 (LSTM training and validation window in Part 1)",
+    "lstm_prediction_dataset": "2024-07-11 to 2026-05-05 (Multi-asset LSTM 1-day-ahead predicted closing prices)",
+    "active_portfolio_formation_period": "2025-03-25 to 2026-05-04 (256 synchronized market sessions with complete 21-equity vectors)",
+    "development_partition": {
+      "start_date": "2025-03-25",
+      "end_date": "2025-10-14",
+      "sessions": 128,
+      "nature": "In-development parameter selection partition (implementation choice: first 50%)"
+    },
+    "out_of_sample_partition": {
+      "start_date": "2025-10-15",
+      "end_date": "2026-05-04",
+      "sessions": 128,
+      "nature": "Quarantined out-of-sample evaluation partition (second 50%)"
+    }
+  },
+  "selected_alpha": 0.95,
+  "selected_lambda": 1.0,
+  "selected_cvar_window_days": 504,
+  "parameter_selection_rule": "Argmax of mean in-development model objective (Predicted_Return - lambda * CVaR) across all 45 candidate combinations; does not constitute realized-return validation (deferred to Part 3)",
+  "cvar_definition": "Rockafellar-Uryasev (2000, 2002) Linear Programming formulation and empirical Historical Simulation consistency check",
+  "loss_definition": "L_s = -w' r_s (positive values denote portfolio losses)",
+  "confidence_levels_tested": [
+    0.9,
+    0.95,
+    0.99
+  ],
+  "lambda_values_tested": [
+    0.1,
+    0.5,
+    1.0,
+    2.0,
+    5.0
+  ],
+  "scenario_windows_tested": [
+    126,
+    252,
+    504
+  ],
+  "total_grid_combinations_evaluated": 45,
+  "weight_constraints": "sum(w_i) == 1.0, w_i >= 0.0 (fully invested, no short-selling)",
+  "objective_formulation": "maximize w' mu_pred - lambda * CVaR_alpha(w)",
+  "n_stocks": 21,
+  "asset_universe": [
+    "AEL.N0000",
+    "CFIN.N0000",
+    "COMB.N0000",
+    "DFCC.N0000",
+    "DIAL.N0000",
+    "HAYL.N0000",
+    "HHL.N0000",
+    "HNB.N0000",
+    "HNB.X000",
+    "JKH.N0000",
+    "LFIN.N0000",
+    "LIOC.N0000",
+    "LOLC.N0000",
+    "MELS.N0000",
+    "NDB.N0000",
+    "NTB.N0000",
+    "PLC.N0000",
+    "SAMP.N0000",
+    "SINS.N0000",
+    "SUN.N0000",
+    "VONE.N0000"
+  ],
+  "solver": "scipy.optimize.linprog (method='highs')"
+}
