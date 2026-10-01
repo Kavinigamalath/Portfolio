@@ -1,0 +1,19 @@
+{
+  "protocol": "Strict Two-Stage Model Selection (Train & Validation Only)",
+  "winning_model_selected_in_stage_1": "LSTM",
+  "selection_criteria": {
+    "val_normalized_mse": 0.0003093485110661,
+    "generalization_ratio": 0.4285725635813389,
+    "val_r2": 0.990176626614162
+  },
+  "test_set_quarantine_preserved": true,
+  "candidate_models_evaluated": [
+    "SRNN",
+    "LSTM",
+    "GRU",
+    "TCN",
+    "SVR",
+    "Random Forest",
+    "Linear Regression"
+  ]
+}
