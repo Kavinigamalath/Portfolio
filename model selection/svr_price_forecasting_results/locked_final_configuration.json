@@ -1,0 +1,20 @@
+{
+  "locked_window_size": 21,
+  "locked_hyperparameters": {
+    "C": 1.0,
+    "epsilon": 0.01,
+    "gamma": 0.05,
+    "kernel": "rbf"
+  },
+  "validation_mean_mse": 0.0002590120987316298,
+  "validation_median_mse": 0.00024964658852536154,
+  "tuning_subset": [
+    "JKH.N0000",
+    "COMB.N0000",
+    "LIOC.N0000",
+    "DIAL.N0000",
+    "HAYL.N0000"
+  ],
+  "horizon": 1,
+  "random_state": 42
+}

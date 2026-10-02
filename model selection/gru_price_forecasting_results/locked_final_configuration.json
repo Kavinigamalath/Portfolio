@@ -1,0 +1,14 @@
+{
+  "selected_trial": 38,
+  "random_seed": 42,
+  "window_size": 63,
+  "n_gru_layers": 2,
+  "hidden_units": 30,
+  "dropout": 0.0,
+  "optimizer": "RMSprop",
+  "batch_size": 50,
+  "learning_rate": 0.01,
+  "patience": 15,
+  "loss": "mse",
+  "max_epochs": 150
+}

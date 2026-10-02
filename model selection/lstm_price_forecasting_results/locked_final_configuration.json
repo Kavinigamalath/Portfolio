@@ -1,0 +1,16 @@
+{
+  "selected_trial": 3,
+  "random_seed": 42,
+  "window_size": 21,
+  "n_lstm_layers": 1,
+  "hidden_units": 70,
+  "activation": "tanh",
+  "recurrent_activation": "sigmoid",
+  "dropout": 0.1,
+  "optimizer": "Adam",
+  "batch_size": 30,
+  "learning_rate": 0.01,
+  "patience": 15,
+  "loss": "mse",
+  "max_epochs": 150
+}
