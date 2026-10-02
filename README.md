@@ -117,7 +117,7 @@ To prevent subjective bias or data snooping, **zero parameters are fixed or gues
 ### Candidate Search Space (45 Unique Combinations)
 * **Confidence Level ($\alpha$)**: $\{0.90, 0.95, 0.99\}$ (3 values)
 * **Risk-Aversion Penalty ($\lambda$)**: $\{0.1, 0.5, 1.0, 2.0, 5.0\}$ (5 values)
-* **Historical Scenario Window ($K$)**: $\{252, 504, 756\}$ trading days (1, 2, and 3 trading years) (3 values)
+* **Historical Scenario Window ($K$)**: $\{126, 252, 504\}$ trading days (6 months, 1 year, and 2 trading years) (3 values)
 * **Total Combinations Tested**: $3 \times 5 \times 3 = 45$
 
 ### The Objective Selection Function ($\arg\max$)
@@ -134,7 +134,47 @@ $$\theta^* = \arg\max_{\theta \in \Theta} \left[ \frac{1}{T_{\text{calib}}} \sum
 
 ---
 
-## 7. Non-Overlapping Market Regimes Timeline
+## 7. Rebalancing Frequency & Holding Period Optimization ($H \in \{1, 2, 3, 5, 10, 21\}$ Days)
+
+To ensure that the rebalancing frequency was not an arbitrary or fixed assumption, a systematic empirical holding-period experiment was conducted across candidate horizons $H \in \{1, 2, 3, 5, 10, 21\}$ trading sessions:
+* **1-Day**: Daily rebalancing matching 1-step LSTM forecast cadence.
+* **2-Day & 3-Day**: Multi-day short-term swing holding.
+* **5-Day (Weekly)**: Standard institutional weekly reallocation.
+* **10-Day (Bi-Weekly)**: Fortnightly rebalancing.
+* **21-Day (Monthly)**: Standard calendar-month rebalancing.
+
+Between rebalancing sessions, portfolio weights drift naturally according to asset returns with zero transaction friction.
+
+### Empirical Rebalancing Frequency Test Results
+
+#### A. Market Up (Bull) Regime Holding Period Test
+| Holding Period ($H$) | Realized Net Return | CAGR | Annualized Vol | Sharpe ($R_f=8.5\%$) | Sortino | Max Drawdown | Cumulative Turnover | Total Fees Paid | Final Wealth (Rs.) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1-Day (Daily)** | 14.97% | 50.49% | 13.04% | 2.58 | 4.38 | -5.50% | 2.06x | Rs. 24,738 | Rs. 1,149,674 |
+| **2-Day** | 15.19% | 51.34% | 13.08% | 2.61 | 4.46 | -5.51% | 1.96x | Rs. 23,684 | Rs. 1,151,896 |
+| **3-Day** | 15.33% | 51.89% | 13.08% | 2.64 | 4.53 | -5.46% | 1.92x | Rs. 23,200 | Rs. 1,153,327 |
+| **5-Day (Weekly) ⭐** | **17.37%** | **59.90%** | **12.63%** | **3.14** | **5.76** | **-4.21%** | **1.86x** | **Rs. 22,555** | **Rs. 1,173,717** |
+| **10-Day (Bi-Weekly)** | 15.89% | 54.06% | 12.42% | 2.89 | 4.98 | -4.19% | 1.20x | Rs. 13,701 | Rs. 1,158,927 |
+| **21-Day (Monthly)** | 15.49% | 52.50% | 13.08% | 2.67 | 4.58 | -5.34% | 1.72x | Rs. 20,750 | Rs. 1,154,889 |
+
+#### B. Market Down (Bear) Regime Holding Period Test
+| Holding Period ($H$) | Realized Net Return | CAGR | Annualized Vol | Sharpe ($R_f=8.5\%$) | Sortino | Max Drawdown | Cumulative Turnover | Total Fees Paid | Final Wealth (Rs.) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1-Day (Daily)** | -0.95% | -3.16% | 12.29% | -0.86 | -1.38 | -5.55% | 0.99x | Rs. 10,981 | Rs. 990,501 |
+| **2-Day** | -0.92% | -3.07% | 12.30% | -0.86 | -1.37 | -5.56% | 0.92x | Rs. 10,212 | Rs. 990,760 |
+| **3-Day ⭐** | **-0.88%** | **-2.91%** | **12.31%** | **-0.84** | **-1.34** | **-5.55%** | **0.89x** | **Rs. 9,873** | **Rs. 991,240** |
+| **5-Day (Weekly)** | -1.37% | -4.52% | 12.29% | -0.98 | -1.56 | -5.56% | 0.85x | Rs. 9,447 | Rs. 986,331 |
+| **10-Day (Bi-Weekly)** | -1.78% | -5.86% | 12.24% | -1.10 | -1.74 | -5.56% | 0.82x | Rs. 9,151 | Rs. 982,186 |
+| **21-Day (Monthly)** | -0.88% | -2.93% | 12.28% | -0.85 | -1.35 | -5.56% | 0.80x | Rs. 8,896 | Rs. 991,191 |
+
+### Research Takeaway & Theoretical Insights
+1. **The Bull Market Optimal ($H^* = 5$ Days / Weekly)**: Rebalancing weekly delivers the highest realized return (**+17.37%**), peak Sharpe ratio (**3.14**), and shallowest drawdown (**-4.21%**). By avoiding daily churning, profitable momentum positions are allowed to compound, while transaction friction is reduced by Rs. 2,182.
+2. **The Bear Market Optimal ($H^* = 3$ Days)**: In downward market regimes, 3-day rebalancing achieved the highest capital preservation (**-0.88%** net loss vs -0.95% daily), providing timely defensive reallocations while saving over Rs. 1,100 in broker commission drag.
+3. **Daily Rebalancing ($H = 1$ Day)**: Provides the strictest statistical benchmark and purest tracking of daily LSTM forward predictions, while still outperforming broad market benchmarks across both regimes.
+
+---
+
+## 8. Non-Overlapping Market Regimes Timeline
 
 The 322 synchronized trading sessions (May 21, 2025 to September 18, 2026) are cleanly partitioned at the CSE market peak (**January 30, 2026**) with zero calendar overlap:
 
@@ -151,7 +191,7 @@ The 322 synchronized trading sessions (May 21, 2025 to September 18, 2026) are c
 
 ---
 
-## 8. Final Empirical Backtest Results & Benchmark Comparison
+## 9. Final Empirical Backtest Results & Benchmark Comparison
 
 Backtested on initial capital endowment of **Rs. 1,000,000.00** under full CSE statutory transaction costs (112 bps).
 
@@ -207,7 +247,7 @@ Backtested on initial capital endowment of **Rs. 1,000,000.00** under full CSE s
 
 ---
 
-## 9. Research Hypotheses Proofs & Viva Defense Summary
+## 10. Research Hypotheses Proofs & Viva Defense Summary
 
 ### 3.6.1 Hypothesis 1 (H1)
 > **$H_1$**: *LSTM-based stock price predictions (converted into returns) have a significant impact on improving portfolio returns.*
@@ -240,7 +280,7 @@ Backtested on initial capital endowment of **Rs. 1,000,000.00** under full CSE s
 
 ---
 
-## 10. Automated Governance & Unit Audit Framework (26 / 26 PASS)
+## 11. Automated Governance & Unit Audit Framework (26 / 26 PASS)
 
 Every execution is automatically validated through 26 automated unit checks:
 
@@ -267,7 +307,7 @@ Every execution is automatically validated through 26 automated unit checks:
 
 ---
 
-## 11. Directory Structure
+## 12. Directory Structure
 
 ```text
 Portfolio/
@@ -299,7 +339,7 @@ Portfolio/
 
 ---
 
-## 12. Reproduction & Execution Instructions
+## 13. Reproduction & Execution Instructions
 
 To re-run and replicate the complete pipeline from scratch:
 
