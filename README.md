@@ -188,7 +188,7 @@ The 322 synchronized trading sessions (May 21, 2025 to September 18, 2026) are c
 | Market Regime | Directory | Calibration Horizon | Out-of-Sample Horizon | Total Sessions |
 | :--- | :--- | :---: | :---: | :---: |
 | **Market Up (Bull)** | [`portfolio_bull_market/`](file:///c:/Users/SN%20Gamalath/Documents/GitHub/Portfolio/portfolio_bull_market) | 2025-05-21 to 2025-09-23 | 2025-09-24 to **2026-01-30** | 172 |
-| **Market Down (Bear)** | [`portfolio_bear_market/`](file:///c:/Users/SN%20Gamalath/Documents/GitHub/Portfolio/portfolio) | **2026-02-02** to 2026-05-22 | 2026-05-25 to 2026-09-17 | 150 |
+| **Market Down (Bear)** | [`portfolio_bear_market/`](file:///c:/Users/SN%20Gamalath/Documents/GitHub/Portfolio/portfolio_bear_market) | **2026-02-02** to 2026-05-22 | 2026-05-25 to 2026-09-17 | 150 |
 
 ---
 
@@ -313,10 +313,10 @@ Every execution is automatically validated through 26 automated unit checks:
 ```text
 Portfolio/
 ├── README.md                                  # Comprehensive System Documentation (This File)
-├── Transaction_Cost.xlsx                      # Statutory CSE Tariff Specification
 ├── dataset/                                   # Historical Data, Benchmarks & Adjustments
 │   ├── ASPI.xlsx                              # Broad-Market ASPI Official Traded Values
 │   ├── S&P20 SL.xlsx                          # Official S&P Sri Lanka 20 Traded Values
+│   ├── Transaction_Cost.xlsx                  # Statutory CSE Tariff Specification
 │   ├── DATASET without Adjustments.xlsx       # Raw Traded CSE Equity Data
 │   └── adjusted close prices.ipynb            # Corporate Action Price Adjustments
 ├── model selection/                           # Machine Learning & Deep Learning Models
