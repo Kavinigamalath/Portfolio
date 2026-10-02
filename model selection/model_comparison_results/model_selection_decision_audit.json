@@ -8,12 +8,9 @@
   },
   "test_set_quarantine_preserved": true,
   "candidate_models_evaluated": [
-    "SRNN",
-    "LSTM",
-    "GRU",
-    "TCN",
+    "Linear Regression",
     "SVR",
-    "Random Forest",
-    "Linear Regression"
+    "GRU",
+    "LSTM"
   ]
 }

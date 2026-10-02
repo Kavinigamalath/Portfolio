@@ -67,9 +67,10 @@ flowchart TD
   * **S&P Sri Lanka 20 (S&P SL20)**: Top 20 liquid large-cap blue-chip equities.
   * **Equal-Weight ($1/N$)**: DeMiguel et al. (2009) naive allocation with natural daily buy-and-hold price drift.
   * **Risk-Free Rate ($R_f$)**: $8.50\%$ annualized baseline (Central Bank of Sri Lanka 3-month Treasury Bill rate).
-* **Transaction Fee Schedule**: Statutory SEC Sri Lanka sliding-scale rule:
-  * **$1.1200\%$ (112 bps)** on trade value $\le \text{Rs. } 50,000,000$.
-  * **$0.6125\%$ (61.25 bps)** on the portion $> \text{Rs. } 50,000,000$.
+* **Transaction Fee Schedule**: Ingested directly from `dataset/Transaction_Cost.xlsx`:
+  > *"Transaction cost applicable for equity & debt securities given below: Equity - with effect from 28th July 2025: Transactions up to Rs. 100 Million - 1.12%; Over Rs. 100 Million - 0.6125%"*
+  * **Tier 1 (Up to Rs. 100 Million):** Total Statutory Tariff = **1.1200% (112 basis points)**
+  * **Tier 2 (Over Rs. 100 Million):** Reduced Statutory Tariff = **0.6125% (61.25 basis points)**
 
 ---
 
@@ -89,7 +90,7 @@ The forecasting engine is located in [`model selection/`](file:///c:/Users/SN%20
 
 ## 5. Part 2: Tail-Risk Convex Optimization Formulation
 
-The CVaR optimization engine is implemented in [`CVaR_Portfolio_Optimization.ipynb`](file:///c:/Users/SN%20Gamalath/Documents/GitHub/Portfolio/portfolio/CVaR_Portfolio_Optimization.ipynb).
+The CVaR optimization engine is implemented in [`CVaR_Portfolio_Optimization.ipynb`](file:///c:/Users/SN%20Gamalath/Documents/GitHub/Portfolio/portfolio_bear_market/CVaR_Portfolio_Optimization.ipynb).
 
 ### Mathematical Model (Rockafellar & Uryasev, 2000)
 Rather than using variance (Markowitz mean-variance), which penalizes upside volatility, we optimize Conditional Value-at-Risk (CVaR), a coherent risk measure that quantifies expected losses in the $(1-\alpha)$ worst-case tail:
@@ -187,7 +188,7 @@ The 322 synchronized trading sessions (May 21, 2025 to September 18, 2026) are c
 | Market Regime | Directory | Calibration Horizon | Out-of-Sample Horizon | Total Sessions |
 | :--- | :--- | :---: | :---: | :---: |
 | **Market Up (Bull)** | [`portfolio_bull_market/`](file:///c:/Users/SN%20Gamalath/Documents/GitHub/Portfolio/portfolio_bull_market) | 2025-05-21 to 2025-09-23 | 2025-09-24 to **2026-01-30** | 172 |
-| **Market Down (Bear)** | [`portfolio/`](file:///c:/Users/SN%20Gamalath/Documents/GitHub/Portfolio/portfolio) | **2026-02-02** to 2026-05-22 | 2026-05-25 to 2026-09-17 | 150 |
+| **Market Down (Bear)** | [`portfolio_bear_market/`](file:///c:/Users/SN%20Gamalath/Documents/GitHub/Portfolio/portfolio) | **2026-02-02** to 2026-05-22 | 2026-05-25 to 2026-09-17 | 150 |
 
 ---
 
@@ -220,7 +221,7 @@ Backtested on initial capital endowment of **Rs. 1,000,000.00** under full CSE s
 ---
 
 ### B. Market Down (Bear) Regime Backtest (75 OOS Sessions)
-*Source: [`portfolio/part3_backtest_results/benchmark_comparison.csv`](file:///c:/Users/SN%20Gamalath/Documents/GitHub/Portfolio/portfolio/part3_backtest_results/benchmark_comparison.csv)*
+*Source: [`portfolio_bear_market/part3_backtest_results/benchmark_comparison.csv`](file:///c:/Users/SN%20Gamalath/Documents/GitHub/Portfolio/portfolio_bear_market/part3_backtest_results/benchmark_comparison.csv)*
 
 | Performance & Risk Metric | CVaR Optimized (Net) | CVaR Optimized (Gross) | Equal-Weight (1/N Net) | S&P SL20 Index | ASPI Index |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -330,7 +331,7 @@ Portfolio/
 │   ├── Portfolio_Backtest.ipynb               # Part 3 Backtest & Multi-Benchmark Audit
 │   ├── cvar_portfolio_optimization_results/   # Optimal Weights, Scenarios, Validation Summary
 │   └── part3_backtest_results/                # Realized Timeseries, Benchmark Comparison, Figures
-└── portfolio/                                 # MARKET DOWN (BEAR) REGIME WORKFLOW
+└── portfolio_bear_market/                                 # MARKET DOWN (BEAR) REGIME WORKFLOW
     ├── CVaR_Portfolio_Optimization.ipynb      # Part 2 Optimization (Argmax Alpha=0.90, Lambda=0.1, K=504)
     ├── Portfolio_Backtest.ipynb               # Part 3 Backtest & Multi-Benchmark Audit
     ├── cvar_portfolio_optimization_results/   # Optimal Weights, Scenarios, Validation Summary
@@ -356,8 +357,8 @@ jupyter nbconvert --to notebook --execute portfolio_bull_market/CVaR_Portfolio_O
 jupyter nbconvert --to notebook --execute portfolio_bull_market/Portfolio_Backtest.ipynb --inplace
 
 # 4. Execute Market Down (Bear) Workflow
-jupyter nbconvert --to notebook --execute portfolio/CVaR_Portfolio_Optimization.ipynb --inplace
-jupyter nbconvert --to notebook --execute portfolio/Portfolio_Backtest.ipynb --inplace
+jupyter nbconvert --to notebook --execute portfolio_bear_market/CVaR_Portfolio_Optimization.ipynb --inplace
+jupyter nbconvert --to notebook --execute portfolio_bear_market/Portfolio_Backtest.ipynb --inplace
 ```
 
 All figures, CSV tables, and validation logs will automatically refresh and render directly within their respective result folders.
