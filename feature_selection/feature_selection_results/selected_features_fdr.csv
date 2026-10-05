@@ -1,0 +1,5 @@
+Selected_Feature_FDR,Selection_Criterion
+Close (Rs.),Benjamini-Hochberg FDR p < 0.05 in all 21 stocks AND mean |r| >= 0.70
+High (Rs.),Benjamini-Hochberg FDR p < 0.05 in all 21 stocks AND mean |r| >= 0.70
+Low (Rs.),Benjamini-Hochberg FDR p < 0.05 in all 21 stocks AND mean |r| >= 0.70
+Open,Benjamini-Hochberg FDR p < 0.05 in all 21 stocks AND mean |r| >= 0.70
