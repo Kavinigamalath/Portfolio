@@ -1,0 +1,5 @@
+Selected_Feature,Selection_Criterion
+Open,Pearson p < 0.05 in ALL 21 stocks AND |r| >= 0.70 in ALL 21 stocks
+High (Rs.),Pearson p < 0.05 in ALL 21 stocks AND |r| >= 0.70 in ALL 21 stocks
+Low (Rs.),Pearson p < 0.05 in ALL 21 stocks AND |r| >= 0.70 in ALL 21 stocks
+Close (Rs.),Pearson p < 0.05 in ALL 21 stocks AND |r| >= 0.70 in ALL 21 stocks
