@@ -70,5 +70,7 @@
     "SUN.N0000",
     "VONE.N0000"
   ],
-  "solver": "scipy.optimize.linprog (method='highs')"
+  "solver": "scipy.optimize.linprog (method='highs')",
+  "selected_holding_period_days": 21,
+  "selected_holding_period_label": "21-Day (Monthly)"
 }

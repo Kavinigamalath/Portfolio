@@ -3,6 +3,8 @@
   "winning_model_selected_in_stage_1": "LSTM",
   "selection_criteria": {
     "val_normalized_mse": 0.0003093485110661,
+    "val_mad_lkr": 1.2619914536674817,
+    "val_normalized_mad": 0.0125326677447273,
     "generalization_ratio": 0.4285725635813389,
     "val_r2": 0.990176626614162
   },
