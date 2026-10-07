@@ -23,6 +23,8 @@
   "selected_alpha": 0.9,
   "selected_lambda": 0.1,
   "selected_cvar_window_days": 126,
+  "selected_holding_period_days": 21,
+  "selected_holding_period_label": "21-Day (Monthly)",
   "parameter_selection_rule": "Argmax of mean in-development model objective (Predicted_Return - lambda * CVaR) across all 45 candidate combinations; does not constitute realized-return validation (deferred to Part 3)",
   "cvar_definition": "Rockafellar-Uryasev (2000, 2002) Linear Programming formulation and empirical Historical Simulation consistency check",
   "loss_definition": "L_s = -w' r_s (positive values denote portfolio losses)",
@@ -71,6 +73,5 @@
     "VONE.N0000"
   ],
   "solver": "scipy.optimize.linprog (method='highs')",
-  "selected_holding_period_days": 21,
-  "selected_holding_period_label": "21-Day (Monthly)"
+  "execution_order_generation": "Continuous weight optimization with OMS discrete integer share sizing: floor(w_i * Wealth / Price), residual cash buffer held."
 }
