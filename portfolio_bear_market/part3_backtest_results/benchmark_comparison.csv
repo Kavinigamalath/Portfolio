@@ -1,22 +1,22 @@
 Performance & Risk Metric,CVaR Optimized (Net),CVaR Optimized (Gross),Equal-Weight Buy-and-Hold (Net),S&P SL20 Index,ASPI Index
-Total Realized Return (%),-1.57%,0.15%,-5.22%,-3.60%,-5.36%
-Annualized Return / CAGR (%),-5.19%,0.52%,-16.48%,-11.59%,-16.91%
-Annualized Volatility (%),12.51%,12.18%,10.47%,9.25%,10.15%
-Sharpe Ratio (Rf = 8.5% baseline),-1.04,-0.60,-2.12,-2.20,-2.61
-Sharpe Ratio (Rf = 0.0% zero-rate),-0.36,0.10,-1.31,-1.29,-1.78
-Sortino Ratio (Rf = 8.5%),-0.08,-0.05,-0.17,-0.18,-0.21
-Maximum Drawdown (%),-5.93%,-5.48%,-5.94%,-5.16%,-6.25%
-Realized CVaR (90%) (%),1.20%,1.13%,0.96%,0.83%,0.95%
-Realized CVaR (95%) (%),1.37%,1.30%,1.06%,0.96%,1.14%
-Realized CVaR (99%) (%),1.55%,1.55%,1.24%,1.08%,1.44%
-Paired t-Stat vs ASPI Index,+1.32,+2.12,+1.11,+1.32,Reference
-p-Value vs ASPI (H0: Excess=0),0.1923,0.0374,0.2692,0.1908,Reference
-Paired t-Stat vs S&P SL20 Index,+0.65,+1.28,-0.40,Reference,-1.32
-p-Value vs S&P SL20 (H0: Excess=0),0.5168,0.2052,0.6893,Reference,0.1908
-Paired t-Stat vs Equal-Weight (1/N),+1.00,+1.87,Reference,+0.40,-1.11
-p-Value vs Equal-Weight (H0: Excess=0),0.3220,0.0649,Reference,0.6893,0.2692
-t-Stat vs Risk-Free Rate (Rf=8.5%),-0.57,-0.32,-1.16,-1.20,-1.43
-p-Value vs Risk-Free (H0: Excess=0),0.5706,0.7462,0.2514,0.2331,0.1582
-Cumulative Turnover (x capital),1.54x,1.54x,1.00x (Buy & Hold),Passive Index,Passive Index
-Total Transaction Cost (Rs.),"Rs. 17,147.28",Rs. 0.00,"Rs. 11,200.00",N/A,N/A
-Final Portfolio Wealth (Rs.),"Rs. 984,261.17","Rs. 1,001,549.77","Rs. 947,805.20","Rs. 964,015.80","Rs. 946,361.61"
+Total Realized Return (%),-4.69%,-1.76%,-5.22%,-3.60%,-5.36%
+Annualized Return / CAGR (%),-14.90%,-5.80%,-16.48%,-11.59%,-16.91%
+Annualized Volatility (%),12.44%,11.96%,10.47%,9.25%,10.15%
+Sharpe Ratio (Rf = 8.5% baseline),-1.92,-1.15,-2.12,-2.20,-2.61
+Sharpe Ratio (Rf = 0.0% zero-rate),-1.24,-0.44,-1.31,-1.29,-1.78
+Sortino Ratio (Rf = 8.5%),-0.14,-0.09,-0.17,-0.18,-0.21
+Maximum Drawdown (%),-6.46%,-5.13%,-5.94%,-5.16%,-6.25%
+Realized CVaR (90%) (%),1.19%,1.08%,0.96%,0.83%,0.95%
+Realized CVaR (95%) (%),1.40%,1.25%,1.06%,0.96%,1.14%
+Realized CVaR (99%) (%),1.68%,1.68%,1.24%,1.08%,1.44%
+Paired t-Stat vs ASPI Index,+0.26,+1.55,+1.11,+1.32,Reference
+p-Value vs ASPI (H0: Excess=0),0.7943,0.1252,0.2692,0.1908,Reference
+Paired t-Stat vs S&P SL20 Index,-0.31,+0.71,-0.40,Reference,-1.32
+p-Value vs S&P SL20 (H0: Excess=0),0.7539,0.4800,0.6893,Reference,0.1908
+Paired t-Stat vs Equal-Weight (1/N),-0.17,+1.12,Reference,+0.40,-1.11
+p-Value vs Equal-Weight (H0: Excess=0),0.8622,0.2646,Reference,0.6893,0.2692
+t-Stat vs Risk-Free Rate (Rf=8.5%),-1.05,-0.63,-1.16,-1.20,-1.43
+p-Value vs Risk-Free (H0: Excess=0),0.2984,0.5317,0.2514,0.2331,0.1582
+Cumulative Turnover (x capital),2.68x,2.68x,1.00x (Buy & Hold),Passive Index,Passive Index
+Total Transaction Cost (Rs.),"Rs. 29,810.39",Rs. 0.00,"Rs. 11,200.00",N/A,N/A
+Final Portfolio Wealth (Rs.),"Rs. 953,122.02","Rs. 982,386.49","Rs. 947,805.20","Rs. 964,015.80","Rs. 946,361.61"

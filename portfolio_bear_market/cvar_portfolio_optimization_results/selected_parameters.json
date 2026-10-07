@@ -22,7 +22,7 @@
   },
   "selected_alpha": 0.9,
   "selected_lambda": 0.1,
-  "selected_cvar_window_days": 504,
+  "selected_cvar_window_days": 252,
   "parameter_selection_rule": "Argmax of mean in-development model objective (Predicted_Return - lambda * CVaR) across all 45 candidate combinations; does not constitute realized-return validation (deferred to Part 3)",
   "cvar_definition": "Rockafellar-Uryasev (2000, 2002) Linear Programming formulation and empirical Historical Simulation consistency check",
   "loss_definition": "L_s = -w' r_s (positive values denote portfolio losses)",

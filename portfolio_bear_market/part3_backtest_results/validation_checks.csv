@@ -1,8 +1,8 @@
 Check_ID,Audit_Description,Status,Details
 CHECK_01,Strict Information Firewall: Formation precedes evaluation date,PASS,Min session step: 1
 CHECK_02,Evaluation Date Calendar Alignment,PASS,Final evaluation: 2026-09-18
-CHECK_03,"Frozen Optimization Hyperparameters (alpha=0.9, lambda=0.1, K=504)",PASS,Parameters verified from Part 2
-CHECK_04,Budget Constraint Compliance (sum(w) == 1.0),PASS,Max deviation: 2.22e-16
+CHECK_03,"Frozen Optimization Hyperparameters (alpha=0.9, lambda=0.1, K=252)",PASS,Parameters verified from Part 2
+CHECK_04,Budget Constraint Compliance (sum(w) == 1.0),PASS,Max deviation: 4.44e-16
 CHECK_05,Long-Only Constraint Compliance (w_i >= 0),PASS,Min weight observed: 0.00e+00
 CHECK_06,Chronological Monotonicity & Uniqueness of Formation Dates,PASS,Unique dates: 75
 CHECK_07,Full Realized Asset Return Matrix Completeness (75x21),PASS,"Zero missing values across 1,575 observations"
