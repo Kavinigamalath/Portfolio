@@ -6,7 +6,7 @@
     "historical_scenarios_dataset": "2012-07-02 to 2026-05-05 (3,285 market sessions, providing up to 504-day historical scenario loss distributions)",
     "lstm_model_training_context": "2015-2026 (LSTM training and validation window in Part 1)",
     "lstm_prediction_dataset": "2024-07-11 to 2026-05-05 (Multi-asset LSTM 1-day-ahead predicted closing prices)",
-    "active_portfolio_formation_period": "2025-09-09 to 2026-05-29 (172 synchronized sessions: 86 calib + 86 OOS)",
+    "active_portfolio_formation_period": "2026-02-02 to 2026-09-17 (150 synchronized sessions: 75 calib + 75 OOS)",
     "development_partition": {
       "start_date": "2026-02-02",
       "end_date": "2026-05-29",
