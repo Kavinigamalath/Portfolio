@@ -1,22 +1,14 @@
-Performance & Risk Metric,CVaR Optimized (Net),CVaR Optimized (Gross),Equal-Weight Buy-and-Hold (Net),S&P SL20 Index,ASPI Index
-Total Realized Return (%),+15.45%,+17.88%,+9.25%,+8.49%,+11.12%
-Annualized Return / CAGR (%),+52.35%,+61.93%,+29.58%,+26.96%,+36.19%
-Annualized Volatility (%),14.25%,13.84%,11.58%,11.92%,11.60%
-Sharpe Ratio (Official CBSL Rf),2.49,3.01,1.64,1.42,2.07
-Sharpe Ratio (Rf = 0.0% zero-rate),3.03,3.55,2.30,2.06,2.72
-Sortino Ratio (Official CBSL Rf),0.27,0.34,0.15,0.13,0.18
-Maximum Drawdown (%),-5.87%,-5.82%,-9.22%,-9.64%,-8.73%
-Realized CVaR (90%) (%),1.34%,1.22%,1.29%,1.35%,1.33%
-Realized CVaR (95%) (%),1.52%,1.49%,1.78%,1.85%,1.67%
-Realized CVaR (99%) (%),2.08%,2.08%,2.66%,2.89%,2.88%
-Paired t-Stat vs ASPI Index,+0.61,+0.99,-0.50,-0.77,Reference
-p-Value vs ASPI (H0: Excess=0),0.5438,0.3273,0.6155,0.4455,Reference
-Paired t-Stat vs S&P SL20 Index,+1.04,+1.45,+0.23,Reference,+0.77
-p-Value vs S&P SL20 (H0: Excess=0),0.3015,0.1506,0.8166,Reference,0.4455
-Paired t-Stat vs Equal-Weight (1/N),+1.22,+1.75,Reference,-0.23,+0.50
-p-Value vs Equal-Weight (H0: Excess=0),0.2244,0.0845,Reference,0.8166,0.6155
-t-Stat vs Risk-Free Rate (CBSL),+1.46,+1.76,+0.96,+0.83,+1.21
-p-Value vs Risk-Free (H0: Excess=0),0.1490,0.0828,0.3407,0.4077,0.2308
-Cumulative Turnover (x capital),1.84x,1.84x,1.00x (Buy & Hold),Passive Index,Passive Index
-Total Transaction Cost (Rs.),"Rs. 21,570.97",Rs. 0.00,"Rs. 11,200.00",N/A,N/A
-Final Portfolio Wealth (Rs.),"Rs. 1,154,510.87","Rs. 1,178,797.91","Rs. 1,092,472.43","Rs. 1,084,876.65","Rs. 1,111,170.68"
+Performance & Risk Metric,CVaR Optimized (Net),CVaR Optimized (Gross),Equal-Weight Buy-and-Hold (Net),Equal-Weight Buy-and-Hold (Gross),S&P SL20 Index,ASPI Index
+Total Realized Return (%),+15.45%,+17.88%,+9.25%,+10.48%,+8.49%,+11.12%
+Annualized Return / CAGR (%),+52.35%,+61.93%,+29.58%,+33.93%,+26.96%,+36.19%
+Annualized Volatility (%),14.25%,13.84%,11.58%,11.57%,11.92%,11.60%
+Sharpe Ratio (Official CBSL Rf),2.49,3.01,1.64,1.93,1.42,2.07
+Sharpe Ratio (Rf = 0.0% zero-rate),3.03,3.55,2.30,2.58,2.06,2.72
+Sortino Ratio (Official CBSL Rf),0.27,0.34,0.15,0.17,0.13,0.18
+Maximum Drawdown (%),-5.87%,-5.82%,-9.22%,-9.22%,-9.64%,-8.73%
+Realized CVaR (90%) (%),1.34%,1.22%,1.29%,1.29%,1.35%,1.33%
+Realized CVaR (95%) (%),1.52%,1.49%,1.78%,1.78%,1.85%,1.67%
+Realized CVaR (99%) (%),2.08%,2.08%,2.66%,2.66%,2.89%,2.88%
+Cumulative Turnover (x capital),1.84x,1.84x,1.00x (Buy & Hold),1.00x (Buy & Hold),Passive Index,Passive Index
+Total Transaction Cost (Rs.),"Rs. 21,570.97",Rs. 0.00,"Rs. 11,200.00",Rs. 0.00,N/A,N/A
+Final Portfolio Wealth (Rs.),"Rs. 1,154,510.87","Rs. 1,178,797.91","Rs. 1,092,472.43","Rs. 1,104,846.71","Rs. 1,084,876.65","Rs. 1,111,170.68"

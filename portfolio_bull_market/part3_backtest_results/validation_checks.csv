@@ -13,3 +13,6 @@ CHECK_11,"Strict Mathematical Separation of Gross Return, Drag & Net Return",PAS
 CHECK_12,Official S&P SL20 Benchmark Ingestion & Alignment,PASS,86 non-fabricated returns
 CHECK_13,Official ASPI Broad-Market Benchmark Ingestion & Alignment,PASS,86 non-fabricated returns
 CHECK_14,Equal-Weight Buy-and-Hold Benchmark Fidelity (1/21 initial allocation with natural drift),PASS,86 non-fabricated buy-and-hold returns
+CHECK_15,Regime Boundary & Final Return Interval Continuity,PASS,Final interval: 2026-01-30 -> 2026-02-02
+CHECK_16,Fee-Timing & Net Compounding Mathematical Consistency (R_net = R_gross - drag),PASS,"Simulated: Rs. 1,154,510.87 vs Actual: Rs. 1,154,510.87"
+CHECK_17,CBSL Risk-Free Rate Formation-Date Alignment (Strict PubDate <= Formation_Date),PASS,All 86 rates matched at interval start (no look-ahead)
