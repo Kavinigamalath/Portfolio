@@ -3,10 +3,10 @@
   "research_title": "Portfolio Optimization on the Colombo Stock Exchange by Integrating LSTM Price Forecasts with CVaR Risk and Transaction Cost (Market Downturn Regime: 2026)",
   "part_scope_note": "Part 2 strictly excludes transaction costs, turnover fees, and benchmark performance evaluation by design; transaction costs are incorporated in Part 3.",
   "timeline_scope": {
-    "historical_scenarios_dataset": "2012-07-02 to 2026-05-05 (3,285 market sessions, providing up to 504-day historical scenario loss distributions)",
+    "historical_scenarios_dataset": "2012-02-22 to 2026-09-29 (3,524 market sessions, providing rolling scenario loss distributions up to 504 days before each formation date)",
     "lstm_model_training_context": "2015-2026 (LSTM training and validation window in Part 1)",
-    "lstm_prediction_dataset": "2024-07-11 to 2026-05-05 (Multi-asset LSTM 1-day-ahead predicted closing prices)",
-    "active_portfolio_formation_period": "2025-09-09 to 2026-05-29 (172 synchronized sessions: 86 calib + 86 OOS)",
+    "lstm_prediction_dataset": "2025-05-14 to 2026-09-18 (Multi-asset LSTM 1-day-ahead predicted closing prices)",
+    "active_portfolio_formation_period": "2026-02-02 to 2026-09-17 (150 synchronized sessions: 75 calib + 75 OOS)",
     "development_partition": {
       "start_date": "2026-02-02",
       "end_date": "2026-05-29",
@@ -22,7 +22,9 @@
   },
   "selected_alpha": 0.9,
   "selected_lambda": 0.1,
-  "selected_cvar_window_days": 504,
+  "selected_cvar_window_days": 252,
+  "selected_holding_period_days": 10,
+  "selected_holding_period_label": "10-Day (Bi-Weekly)",
   "parameter_selection_rule": "Argmax of mean in-development model objective (Predicted_Return - lambda * CVaR) across all 45 candidate combinations; does not constitute realized-return validation (deferred to Part 3)",
   "cvar_definition": "Rockafellar-Uryasev (2000, 2002) Linear Programming formulation and empirical Historical Simulation consistency check",
   "loss_definition": "L_s = -w' r_s (positive values denote portfolio losses)",
@@ -44,7 +46,7 @@
     504
   ],
   "total_grid_combinations_evaluated": 45,
-  "weight_constraints": "sum(w_i) == 1.0, w_i >= 0.0 (fully invested, no short-selling)",
+  "weight_constraints": "sum(w_i) == 1.0, 0.0 <= w_i <= 0.20 (fully invested, long-only, 20% single-equity diversification cap)",
   "objective_formulation": "maximize w' mu_pred - lambda * CVaR_alpha(w)",
   "n_stocks": 21,
   "asset_universe": [
@@ -70,5 +72,6 @@
     "SUN.N0000",
     "VONE.N0000"
   ],
-  "solver": "scipy.optimize.linprog (method='highs')"
+  "solver": "scipy.optimize.linprog (method='highs')",
+  "execution_order_generation": "Continuous weight optimization with OMS discrete integer share sizing: floor(w_i * Wealth / Price), residual cash buffer held."
 }
